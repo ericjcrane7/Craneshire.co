@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">
 <style>
-/* Shared styles for index.src.html (home) and apps.src.html (apps).
+/* Shared styles for index.src.html (home), apps.src.html (apps) and privacy.src.html (privacy).
    build.py inlines this file where a page says <!--@INCLUDE site.css@-->. */
 :root{
   --night:#14213a; --dusk:#22355a; --ember:#f2b56b; --ember-2:#e3904f;
@@ -179,6 +179,11 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 footer .logo{height:60px;width:auto}
 footer .privacy{flex-basis:100%;margin:6px 0 0;font-size:.9rem;line-height:1.55;max-width:60em}
 footer .privacy a{color:var(--cream)}
+
+/* ---------- Privacy page: one column of text ---------- */
+.legal{padding:40px 0 104px}
+.legal h2{font-size:1.75rem;line-height:1.2;margin:40px 0 12px}
+.legal a{text-underline-offset:3px}
 
 /* ---------- Apps page: one card each, with where to get it ---------- */
 .pagehead{padding:164px 0 0}
@@ -467,7 +472,7 @@ footer .privacy a{color:var(--cream)}
     <svg class="logo" viewBox="0 0 470 120" role="img" aria-label="Craneshire, app studio"><use href="#cs-mark" width="120" height="120"/><text class="word" x="146" y="70">CRANESHIRE</text><text class="sub" x="148" y="100">APP STUDIO</text></svg>
     <span>Based in Hammondsport, New York</span>
     <span>© 2026 Craneshire LLC</span>
-    <p class="privacy"><b>Privacy.</b> This website uses no cookies, analytics, forms or browser storage. Fonts load from Google Fonts, and the website's host keeps standard server logs. How the apps handle data is set out in the <a href="https://cranecourse.github.io/crane-course-support/privacy.html">Crane Course privacy policy</a> and the <a href="https://cranecourse.github.io/off-course-support/privacy.html">Off Course privacy policy</a>. Apple, iPhone, Apple Watch and App Store are trademarks of Apple Inc. Android, Wear OS and Google Play are trademarks of Google LLC.</p>
+    <p class="privacy"><b><a href="privacy.html">Privacy.</a></b> This website uses no cookies, analytics, forms or browser storage. Fonts load from Google Fonts, and the website's host keeps standard server logs. How the apps handle data is set out in the <a href="https://cranecourse.github.io/crane-course-support/privacy.html">Crane Course privacy policy</a> and the <a href="https://cranecourse.github.io/off-course-support/privacy.html">Off Course privacy policy</a>. Apple, iPhone, Apple Watch and App Store are trademarks of Apple Inc. Android, Wear OS and Google Play are trademarks of Google LLC.</p>
   </div>
 </footer>
 
